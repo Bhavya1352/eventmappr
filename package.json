@@ -51,6 +51,7 @@
     "vite-plugin-compression": "^0.5.1"
   },
   "overrides": {
+    "body-parser": "2.4.0",
     "source-map-js": "1.2.2",
     "svgo": "2.8.1",
     "vite": "8.0.16"
